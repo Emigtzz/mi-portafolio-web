@@ -180,6 +180,25 @@
         }
         .s-sub { color: var(--text-2); margin-top: 1rem; max-width: 480px; }
 
+        /* Sobre mí */
+        .about {
+            display: grid; grid-template-columns: 1.1fr 1fr;
+            gap: 4rem; align-items: start;
+        }
+        .about-text p { font-size: 1.05rem; color: var(--text-2); margin-bottom: 1.25rem; }
+        .about-text p:last-child { margin-bottom: 0; }
+        .about-text strong { color: var(--text); font-weight: 500; }
+        .life-title { font-family: var(--mono); font-size: 0.75rem; color: var(--text-3); margin-bottom: 0.5rem; }
+        .life { list-style: none; border-top: 1px solid var(--line); }
+        .life li {
+            display: grid; grid-template-columns: 110px 1fr; gap: 1rem;
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--line);
+        }
+        .life .k { font-size: 0.85rem; color: var(--text-3); }
+        .life .v { font-size: 0.95rem; color: var(--text); }
+        .life .v small { display: block; font-size: 0.85rem; color: var(--text-2); margin-top: 2px; }
+
         /* Habilidades */
         .grid-3 {
             display: grid; grid-template-columns: repeat(3, 1fr);
@@ -293,6 +312,7 @@
             .avatar { width: 120px; height: 120px; }
             section { padding: 90px 0; }
             .grid-3 { grid-template-columns: 1fr; }
+            .about { grid-template-columns: 1fr; gap: 3rem; }
             .card { border-right: 0; border-bottom: 1px solid var(--line); }
             .card:last-child { border-bottom: 0; }
             .interests { grid-template-columns: 1fr 1fr; }
@@ -304,6 +324,7 @@
             .interests { grid-template-columns: 1fr; }
             .facts { gap: 2rem; }
             .actions .socials { margin-left: 0; width: 100%; }
+            .life li { grid-template-columns: 1fr; gap: 0.15rem; }
         }
     </style>
 </head>
@@ -323,6 +344,7 @@
         <a href="#inicio" class="logo">E.G.L_</a>
         <nav>
             <ul>
+                <li class="hide-sm"><a href="#sobre-mi">Sobre mí</a></li>
                 <li class="hide-sm"><a href="#habilidades">Skills</a></li>
                 <li><a href="#proyectos">Proyectos</a></li>
                 <li class="hide-sm"><a href="#intereses">Intereses</a></li>
@@ -357,10 +379,10 @@
                     </div>
                 </div>
                 <div class="facts">
-                    <div class="fact"><b>Tec</b><span>de Monterrey</span></div>
+                    <div class="fact"><b>6º</b><span>semestre</span></div>
                     <div class="fact"><b>3+</b><span>años programando</span></div>
                     <div class="fact"><b>10+</b><span>proyectos</span></div>
-                    <div class="fact"><b>MX</b><span>Manzanillo, Col.</span></div>
+                    <div class="fact"><b>ES · EN</b><span>idiomas</span></div>
                 </div>
             </div>
             <div class="hero-photo">
@@ -370,11 +392,51 @@
     </div>
 </div>
 
+<!-- ── SOBRE MÍ ── -->
+<section id="sobre-mi">
+    <div class="wrap reveal">
+        <div class="s-head">
+            <p class="s-label">01 / Sobre mí</p>
+            <h2 class="s-title">Un poco de mí.</h2>
+        </div>
+        <div class="about">
+            <div class="about-text">
+                <p>
+                    Soy <strong>estudiante de Ingeniería de Software</strong> y voy en sexto semestre.
+                    Me gusta entender cómo funcionan las cosas por dentro y construir proyectos propios,
+                    desde APIs hasta videojuegos.
+                </p>
+                <p>
+                    Durante mucho tiempo fui una persona <strong>tímida</strong>, pero poco a poco me he ido
+                    volviendo más <strong>extrovertido</strong>: hoy disfruto conocer gente, colaborar en equipo
+                    y salir de mi zona de confort.
+                </p>
+                <p>
+                    Mi lengua natal es el español y actualmente estoy <strong>estudiando inglés</strong>
+                    para seguir creciendo y poder trabajar en cualquier parte del mundo.
+                </p>
+            </div>
+            <div>
+                <p class="life-title">Fuera del código</p>
+                <ul class="life">
+                    <li><span class="k">Música</span><span class="v">Luis Miguel, José José, Enjambre, Bad Bunny, Tyler the Creator, Kanye West…<small>De los clásicos al rap, escucho de todo.</small></span></li>
+                    <li><span class="k">Videojuegos</span><span class="v">Valorant, Minecraft y lo que caiga.</span></li>
+                    <li><span class="k">Deporte</span><span class="v">Basketball.</span></li>
+                    <li><span class="k">Lugar favorito</span><span class="v">La playa.</span></li>
+                    <li><span class="k">Comida</span><span class="v">Aguachile, sin discusión.</span></li>
+                    <li><span class="k">Serie</span><span class="v">Stranger Things<small>La que marcó mi infancia.</small></span></li>
+                    <li><span class="k">Idiomas</span><span class="v">Español (nativo) · Inglés (aprendiendo)</span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
 <!-- ── HABILIDADES ── -->
 <section id="habilidades">
     <div class="wrap reveal">
         <div class="s-head">
-            <p class="s-label">01 / Habilidades</p>
+            <p class="s-label">02 / Habilidades</p>
             <h2 class="s-title">Enfoque técnico.</h2>
             <p class="s-sub">Áreas donde concentro mi aprendizaje y donde construyo cosas reales.</p>
         </div>
@@ -402,7 +464,7 @@
 <section id="proyectos">
     <div class="wrap reveal">
         <div class="s-head">
-            <p class="s-label">02 / Proyectos</p>
+            <p class="s-label">03 / Proyectos</p>
             <h2 class="s-title">Lo que he construido.</h2>
             <p class="s-sub">Proyectos académicos y personales: algunos terminados, otros en progreso.</p>
         </div>
@@ -440,7 +502,7 @@
 <section id="stack">
     <div class="wrap reveal">
         <div class="s-head">
-            <p class="s-label">03 / Stack</p>
+            <p class="s-label">04 / Stack</p>
             <h2 class="s-title">Herramientas que uso.</h2>
         </div>
         <div class="stack">
@@ -455,7 +517,7 @@
 <section id="intereses">
     <div class="wrap reveal">
         <div class="s-head">
-            <p class="s-label">04 / Intereses</p>
+            <p class="s-label">05 / Intereses</p>
             <h2 class="s-title">Áreas de exploración.</h2>
             <p class="s-sub">Lo que me mantiene despierto investigando a las 2am.</p>
         </div>
@@ -473,7 +535,7 @@
 <!-- ── CONTACTO ── -->
 <section id="contacto">
     <div class="wrap reveal">
-        <p class="s-label">05 / Contacto</p>
+        <p class="s-label">06 / Contacto</p>
         <h2 class="s-title">¿Construimos algo juntos?</h2>
         <p class="s-sub">Abierto a proyectos, colaboraciones y conversaciones que valgan la pena.</p>
         <div class="contact-actions">
