@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Emiliano — Software Engineer</title>
-    <meta name="description" content="Emiliano Gutiérrez Luna — Ingeniería de Software. Proyectos, stack y contacto.">
+    <title>Emiliano Gutiérrez</title>
+    <meta name="description" content="Emiliano Gutiérrez Luna: quién soy, lo que hago y cómo contactarme.">
     <meta name="theme-color" content="#000000">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -81,21 +81,6 @@
             grid-template-columns: 1fr auto;
             gap: 4rem; align-items: center;
         }
-        .status {
-            display: inline-flex; align-items: center; gap: 8px;
-            font-family: var(--mono);
-            font-size: 0.75rem;
-            color: var(--text-2);
-            border: 1px solid var(--line-2);
-            border-radius: 100px;
-            padding: 6px 14px;
-            margin-bottom: 2rem;
-        }
-        .status-dot {
-            width: 6px; height: 6px; border-radius: 50%;
-            background: #4ade80;
-            box-shadow: 0 0 8px #4ade80;
-        }
         .hero h1 {
             font-size: clamp(3rem, 8vw, 5.5rem);
             font-weight: 700;
@@ -112,7 +97,7 @@
             margin-bottom: 2rem;
         }
         .hero .lead {
-            font-size: 1.125rem;
+            font-size: 1.35rem;
             color: var(--text-2);
             max-width: 480px;
             margin-bottom: 2.5rem;
@@ -155,14 +140,6 @@
         }
         .avatar:hover { filter: grayscale(0%); }
 
-        .facts {
-            display: flex; gap: 3rem; flex-wrap: wrap;
-            margin-top: 4rem; padding-top: 2rem;
-            border-top: 1px solid var(--line);
-        }
-        .fact b { display: block; font-size: 1.5rem; font-weight: 600; letter-spacing: -0.02em; }
-        .fact span { font-size: 0.8rem; color: var(--text-3); }
-
         /* ── SECCIONES ────────────────────────────── */
         section { padding: 120px 0; border-top: 1px solid var(--line); }
         .s-head { margin-bottom: 3.5rem; }
@@ -198,22 +175,7 @@
         .life .v { font-size: 0.95rem; color: var(--text); }
         .life .v small { display: block; font-size: 0.85rem; color: var(--text-2); margin-top: 2px; }
 
-        /* Habilidades */
-        .grid-3 {
-            display: grid; grid-template-columns: repeat(3, 1fr);
-            border: 1px solid var(--line);
-            border-radius: 12px; overflow: hidden;
-        }
-        .card {
-            padding: 2.25rem 2rem;
-            border-right: 1px solid var(--line);
-            transition: background 0.3s;
-        }
-        .card:last-child { border-right: 0; }
-        .card:hover { background: var(--bg-2); }
-        .card h3 { font-size: 1.05rem; font-weight: 600; margin-bottom: 0.6rem; }
-        .card p { font-size: 0.925rem; color: var(--text-2); }
-        .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 1.5rem; }
+        .tags { display: flex; flex-wrap: wrap; gap: 6px; }
         .tag {
             font-family: var(--mono);
             font-size: 0.7rem;
@@ -221,6 +183,7 @@
             border: 1px solid var(--line-2);
             padding: 3px 9px; border-radius: 4px;
         }
+        .tools-title { font-size: 0.85rem; color: var(--text-3); margin: 3rem 0 1rem; }
 
         /* Proyectos */
         .projects { border-top: 1px solid var(--line); }
@@ -236,7 +199,7 @@
         .project .num { font-family: var(--mono); font-size: 0.75rem; color: var(--text-3); }
         .project h3 { font-size: 1.1rem; font-weight: 600; margin-bottom: 0.2rem; transition: color 0.2s; }
         .project p { font-size: 0.9rem; color: var(--text-2); }
-        .project .tags { margin-top: 0; justify-content: flex-end; }
+        .project .tags { justify-content: flex-end; }
 
         /* Stack */
         .stack { display: flex; flex-wrap: wrap; gap: 0.5rem; }
@@ -249,15 +212,6 @@
             transition: color 0.2s, border-color 0.2s;
         }
         .stack span:hover { color: var(--text); border-color: var(--text-3); }
-
-        /* Intereses */
-        .interests {
-            display: grid; grid-template-columns: repeat(3, 1fr);
-            gap: 2.5rem 3rem;
-        }
-        .interest .n { font-family: var(--mono); font-size: 0.75rem; color: var(--text-3); display: block; margin-bottom: 0.75rem; }
-        .interest h3 { font-size: 1rem; font-weight: 600; margin-bottom: 0.4rem; }
-        .interest p { font-size: 0.9rem; color: var(--text-2); }
 
         /* Contacto */
         #contacto { text-align: center; }
@@ -305,23 +259,16 @@
         @media (max-width: 860px) {
             .wrap { padding: 0 1.5rem; }
             .nav ul { gap: 1.25rem; }
-            .nav ul li.hide-sm { display: none; }
             .hero { grid-template-columns: 1fr; gap: 2.5rem; }
             .hero-photo { order: -1; }
             .avatar { width: 120px; height: 120px; }
             section { padding: 90px 0; }
-            .grid-3 { grid-template-columns: 1fr; }
             .about { grid-template-columns: 1fr; gap: 3rem; }
-            .card { border-right: 0; border-bottom: 1px solid var(--line); }
-            .card:last-child { border-bottom: 0; }
-            .interests { grid-template-columns: 1fr 1fr; }
             .project { grid-template-columns: 40px 1fr; }
             .project .tags { display: none; }
             .foot { flex-direction: column; text-align: center; }
         }
         @media (max-width: 520px) {
-            .interests { grid-template-columns: 1fr; }
-            .facts { gap: 2rem; }
             .actions .socials { margin-left: 0; width: 100%; }
             .life li { grid-template-columns: 1fr; gap: 0.15rem; }
         }
@@ -343,10 +290,8 @@
         <a href="#inicio" class="logo">E.G.L_</a>
         <nav>
             <ul>
-                <li class="hide-sm"><a href="#sobre-mi">Sobre mí</a></li>
-                <li class="hide-sm"><a href="#habilidades">Skills</a></li>
-                <li><a href="#proyectos">Proyectos</a></li>
-                <li class="hide-sm"><a href="#intereses">Intereses</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#lo-que-hago">Lo que hago</a></li>
                 <li><a href="#contacto">Contacto</a></li>
             </ul>
         </nav>
@@ -359,16 +304,11 @@
     <div class="wrap" style="width:100%">
         <div class="hero">
             <div>
-                <div class="status"><span class="status-dot"></span>Disponible · 2026</div>
                 <h1>Emiliano</h1>
-                <p class="role">Ing. Software</p>
-                <p class="lead">
-                    Construyendo desde las capas más bajas hasta la nube. Enfocado en
-                    <strong>código limpio</strong>, <strong>arquitecturas sólidas</strong>
-                    y sistemas que <strong>escalan de verdad</strong>.
-                </p>
+                <p class="role">Gutiérrez</p>
+                <p class="lead">Estudiante, gamer y fan de la playa.</p>
                 <div class="actions">
-                    <a href="#proyectos" class="btn btn-primary">Ver proyectos →</a>
+                    <a href="#sobre-mi" class="btn btn-primary">Conóceme →</a>
                     <a href="#contacto" class="btn btn-ghost">Contacto</a>
                     <div class="socials">
                         <a class="social" href="https://github.com/Emigtzz" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-github"/></svg></a>
@@ -376,12 +316,6 @@
                         <a class="social" href="https://www.instagram.com/emigtzzz/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-instagram"/></svg></a>
                         <a class="social" href="mailto:emilianogtz2706@gmail.com" aria-label="Correo"><svg><use href="#i-mail"/></svg></a>
                     </div>
-                </div>
-                <div class="facts">
-                    <div class="fact"><b>6º</b><span>semestre</span></div>
-                    <div class="fact"><b>3+</b><span>años programando</span></div>
-                    <div class="fact"><b>10+</b><span>proyectos</span></div>
-                    <div class="fact"><b>ES · EN</b><span>idiomas</span></div>
                 </div>
             </div>
             <div class="hero-photo">
@@ -419,102 +353,46 @@
     </div>
 </section>
 
-<!-- ── HABILIDADES ── -->
-<section id="habilidades">
+<!-- ── LO QUE HAGO ── -->
+<section id="lo-que-hago">
     <div class="wrap reveal">
         <div class="s-head">
-            <p class="s-label">02 / Habilidades</p>
-            <h2 class="s-title">Enfoque técnico.</h2>
-            <p class="s-sub">Áreas donde concentro mi aprendizaje y donde construyo cosas reales.</p>
-        </div>
-        <div class="grid-3">
-            <div class="card">
-                <h3>Frontend</h3>
-                <p>Estructuras HTML5 semánticas, CSS moderno sin frameworks y lógica JavaScript vanilla. Diseño que funciona.</p>
-                <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
-            </div>
-            <div class="card">
-                <h3>Lógica & Core</h3>
-                <p>Análisis de algoritmos, estructuras de datos y resolución de problemas desde el razonamiento, no el copiar y pegar.</p>
-                <div class="tags"><span class="tag">DSA</span><span class="tag">C++</span><span class="tag">Python</span></div>
-            </div>
-            <div class="card">
-                <h3>Infraestructura</h3>
-                <p>Control de versiones con Git, entornos Linux, despliegues y configuración de APIs REST con Node.js y Express.</p>
-                <div class="tags"><span class="tag">Git</span><span class="tag">Linux</span><span class="tag">Node</span></div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- ── PROYECTOS ── -->
-<section id="proyectos">
-    <div class="wrap reveal">
-        <div class="s-head">
-            <p class="s-label">03 / Proyectos</p>
-            <h2 class="s-title">Lo que he construido.</h2>
-            <p class="s-sub">Proyectos académicos y personales: algunos terminados, otros en progreso.</p>
+            <p class="s-label">02 / Lo que hago</p>
+            <h2 class="s-title">Proyectos.</h2>
+            <p class="s-sub">Algunos de la escuela y otros personales, unos terminados y otros en progreso. También me interesan la ciberseguridad, la IA y emprender.</p>
         </div>
         <div class="projects">
             <div class="project">
                 <span class="num">001</span>
-                <div><h3>Portafolio Personal</h3><p>Diseño y desarrollo completo en HTML, CSS y JS vanilla. Sin frameworks.</p></div>
-                <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+                <div><h3>Sloppy Spectre</h3><p>Juego arcade 2D top-down hecho en Godot 4, con enemigos que te persiguen y varios mapas.</p></div>
+                <div class="tags"><span class="tag">Godot</span></div>
             </div>
             <div class="project">
                 <span class="num">002</span>
-                <div><h3>API REST — Node.js</h3><p>API completa con Express, Sequelize y SQLite. CRUD con autenticación.</p></div>
-                <div class="tags"><span class="tag">Node</span><span class="tag">SQL</span></div>
+                <div><h3>MUTANTE</h3><p>Roguelike 2D isométrico con mutaciones permanentes.</p></div>
+                <div class="tags"><span class="tag">Godot</span></div>
             </div>
             <div class="project">
                 <span class="num">003</span>
-                <div><h3>Sloppy Spectre</h3><p>Juego arcade 2D top-down en Godot 4 con GDScript. IA enemiga y sistema de mapas.</p></div>
-                <div class="tags"><span class="tag">Godot</span><span class="tag">GDScript</span></div>
+                <div><h3>API REST</h3><p>API con Node.js, Express y SQLite, con usuarios y autenticación.</p></div>
+                <div class="tags"><span class="tag">Node.js</span></div>
             </div>
             <div class="project">
                 <span class="num">004</span>
-                <div><h3>MUTANTE — Roguelike</h3><p>Roguelike 2D isométrico con sistema de mutaciones permanentes.</p></div>
-                <div class="tags"><span class="tag">Godot</span><span class="tag">Game Dev</span></div>
+                <div><h3>App móvil</h3><p>App multiplataforma hecha con .NET MAUI.</p></div>
+                <div class="tags"><span class="tag">.NET MAUI</span></div>
             </div>
             <div class="project">
                 <span class="num">005</span>
-                <div><h3>App Móvil .NET MAUI</h3><p>Aplicación multiplataforma con controles avanzados: listas, pickers y validación.</p></div>
-                <div class="tags"><span class="tag">.NET</span><span class="tag">MAUI</span></div>
+                <div><h3>Esta página</h3><p>Hecha a mano con HTML, CSS y JavaScript.</p></div>
+                <div class="tags"><span class="tag">HTML</span></div>
             </div>
         </div>
-    </div>
-</section>
-
-<!-- ── STACK ── -->
-<section id="stack">
-    <div class="wrap reveal">
-        <div class="s-head">
-            <p class="s-label">04 / Stack</p>
-            <h2 class="s-title">Herramientas que uso.</h2>
-        </div>
+        <p class="tools-title">Herramientas que uso</p>
         <div class="stack">
-            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Python</span>
-            <span>C++</span><span>Git</span><span>GitHub</span><span>Linux</span>
-            <span>Node.js</span><span>SQL</span><span>Godot</span><span>.NET MAUI</span>
-        </div>
-    </div>
-</section>
-
-<!-- ── INTERESES ── -->
-<section id="intereses">
-    <div class="wrap reveal">
-        <div class="s-head">
-            <p class="s-label">05 / Intereses</p>
-            <h2 class="s-title">Áreas de exploración.</h2>
-            <p class="s-sub">Lo que me mantiene despierto investigando a las 2am.</p>
-        </div>
-        <div class="interests">
-            <div class="interest"><span class="n">01</span><h3>Arquitectura de Software</h3><p>Patrones de diseño, ciclo de vida y cómo construir sistemas que escalen sin colapsar.</p></div>
-            <div class="interest"><span class="n">02</span><h3>Emprendimiento</h3><p>Flujos operativos, gestión de inventarios y crear valor real con productos técnicos.</p></div>
-            <div class="interest"><span class="n">03</span><h3>Hardware & Sistemas</h3><p>Redes, microcontroladores y la optimización a bajo nivel de sistemas complejos.</p></div>
-            <div class="interest"><span class="n">04</span><h3>Ciberseguridad</h3><p>Fundamentos de seguridad, redes protegidas y pensamiento ofensivo para defender mejor.</p></div>
-            <div class="interest"><span class="n">05</span><h3>Inteligencia Artificial</h3><p>ML, LLMs y cómo la IA está redefiniendo lo que significa escribir software.</p></div>
-            <div class="interest"><span class="n">06</span><h3>Game Development</h3><p>Diseño de mecánicas, física, IA de NPCs y el arte de crear experiencias interactivas.</p></div>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span>
+            <span>C++</span><span>Git</span><span>Linux</span><span>Node.js</span>
+            <span>SQL</span><span>Godot</span><span>.NET MAUI</span>
         </div>
     </div>
 </section>
@@ -522,9 +400,9 @@
 <!-- ── CONTACTO ── -->
 <section id="contacto">
     <div class="wrap reveal">
-        <p class="s-label">06 / Contacto</p>
-        <h2 class="s-title">¿Construimos algo juntos?</h2>
-        <p class="s-sub">Abierto a proyectos, colaboraciones y conversaciones que valgan la pena.</p>
+        <p class="s-label">03 / Contacto</p>
+        <h2 class="s-title">Platiquemos.</h2>
+        <p class="s-sub">Escríbeme por correo o búscame en redes.</p>
         <div class="contact-actions">
             <a href="mailto:emilianogtz2706@gmail.com" class="btn btn-primary">Escríbeme →</a>
         </div>
